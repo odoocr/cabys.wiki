@@ -20,10 +20,10 @@ Una vez Actualizado el catálogo Cabys, podrá ver la lista completa
 
 ![](https://user-images.githubusercontent.com/1874087/96661449-506ebc80-1309-11eb-889b-e25e0e95502b.png)
 
-AL dar clic en alguno de los registros, podrá ver sus detalle y categorías
+AL dar clic en alguno de los registros, podrá ver sus detalle y categorías, también podrá ver en que productos y categorias de Odoo esta siendo utilizado
 
-![](https://user-images.githubusercontent.com/1874087/96661539-83b14b80-1309-11eb-8551-4112e95fc6b1.png)
+![](https://user-images.githubusercontent.com/1874087/97088300-15140c80-15ed-11eb-8be8-c9efe8ce1913.png)
 
 En la vista de formulario de producto, podrá seleccionar un código Cabys
 
-![](https://user-images.githubusercontent.com/1874087/96661606-b3605380-1309-11eb-9c03-2ee0beb62637.png)
+![](https://user-images.githubusercontent.com/1874087/97088408-d468c300-15ed-11eb-97c4-0220571346c7.png)
